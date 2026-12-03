@@ -1,8 +1,8 @@
 # Hi, I'm Tejas Sunil Waske 👋
 
-**Software Developer** · Full-stack web & Android apps · MCA student at Jain University, Bengaluru
+**Software Developer** · Full-stack web & Android apps · **Data Analyst** · MCA student at Jain University, Bengaluru
 
-I build full-stack web applications and Android apps — designing REST APIs, adding secure authentication, working with SQL and NoSQL databases, and deploying projects so people can use them live.
+I build full-stack web applications and Android apps — designing REST APIs, adding secure authentication, working with SQL and NoSQL databases, and deploying projects so people can use them live. I also bring hands-on data analysis experience with Python, SQL, Pandas and Power BI.
 
 🌐 **Portfolio:** [twaske2-dotcom.github.io/tejas-portfolio](https://twaske2-dotcom.github.io/tejas-portfolio/)
 💼 **LinkedIn:** [tejas-waske](https://www.linkedin.com/in/tejas-waske-8b2846249)
@@ -16,6 +16,7 @@ I build full-stack web applications and Android apps — designing REST APIs, ad
 **Frontend:** React · JavaScript · HTML · CSS · Thymeleaf
 **Mobile:** Android (Java, Kotlin) · Flutter · Dart · Room · Firebase
 **Databases:** MySQL · PostgreSQL · MongoDB
+**Data Analysis:** Python · Pandas · NumPy · Power BI · Plotly · EDA
 **Tools:** Git · GitHub · Docker · Render · Postman · Android Studio · VS Code
 
 ---
